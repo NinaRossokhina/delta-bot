@@ -1062,3 +1062,5 @@
 {"t": "2026-11-30T01:35", "task": "daily", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-11-29T21:41", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-11-30T03:48", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-01T14:01", "task": "hot", "model": "anthropic/claude-haiku-4.5", "rub": 0.33579192}
+{"t": "2026-12-02T11:51", "task": "hot", "model": "anthropic/claude-haiku-4.5", "rub": 0.26479248}
