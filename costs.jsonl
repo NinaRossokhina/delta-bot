@@ -1094,3 +1094,5 @@
 {"t": "2026-12-11T03:42", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-11T18:48", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-12T11:03", "task": "daily", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-12T10:53", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-13T02:32", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
