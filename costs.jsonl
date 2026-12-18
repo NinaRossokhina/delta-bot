@@ -1113,3 +1113,6 @@
 {"t": "2026-12-17T02:35", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-17T06:31", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-17T13:16", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-17T23:49", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-18T02:56", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-18T06:34", "task": "hot", "model": "anthropic/claude-haiku-4.5", "rub": 0.55519279}
