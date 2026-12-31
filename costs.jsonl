@@ -1165,3 +1165,6 @@
 {"t": "2026-12-29T21:58", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-30T09:03", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
 {"t": "2026-12-31T00:53", "task": "daily", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-30T23:49", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-31T04:24", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
+{"t": "2026-12-31T11:18", "task": "hot", "model": "google/gemini-flash-latest", "rub": 0.0}
